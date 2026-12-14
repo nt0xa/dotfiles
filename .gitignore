@@ -4,6 +4,11 @@
 !wezterm
 !wezterm/*
 
+!rex
+!rex/*
+!rex/themes
+!rex/themes/*
+
 !nvim
 !nvim/init.lua
 !nvim/luasnippets
